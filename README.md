@@ -31,6 +31,14 @@ Building [**turret-control**](https://github.com/erayfazilordanuc/turret-control
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/erayfazilordanuc/xy-plotter-pic16f887">
+        <img src="assets/xy-plotter.jpg" width="100%" alt="XY pen plotter drawing on A4 paper"/>
+      </a>
+      <p><b><a href="https://github.com/erayfazilordanuc/xy-plotter-pic16f887">xy-plotter-pic16f887</a></b><br>
+      Pen plotter built end to end around a PIC16F887. Bare-metal C firmware (G-code subset, accelerated stepper motion, limit-switch homing),
+      KiCad PCB and a soldered perfboard, and a PySide6 desktop app with a live 3D view, SVG import and a phone page that turns photos into line drawings.</p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/erayfazilordanuc/esp-5dof-manipulator">
         <img src="assets/manipulator.jpg" width="100%" alt="5-DOF robotic arm"/>
       </a>
@@ -38,6 +46,8 @@ Building [**turret-control**](https://github.com/erayfazilordanuc/turret-control
       5-DOF robotic arm built from scratch. Fusion 360 mechanics, ESP32 + PCA9685 servo control,
       forward/inverse kinematics and trajectory generation in NumPy.</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/erayfazilordanuc/rc-plane">
         <img src="assets/rc-plane.jpeg" width="100%" alt="DIY RC plane"/>
@@ -45,8 +55,6 @@ Building [**turret-control**](https://github.com/erayfazilordanuc/turret-control
       <p><b><a href="https://github.com/erayfazilordanuc/rc-plane">rc-plane</a></b><br>
       DIY RC aircraft, airframe to radio link. ESP32 transmitter and ESP32 receiver over nRF24 + ESP-NOW — 4-channel CRC-checked protocol at 50 Hz, shared byte-for-byte between both firmwares.</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/erayfazilordanuc/React-Native--ESP-Communication">
         <img src="assets/ble.png" width="100%" alt="React Native and ESP32 over BLE"/>
@@ -54,6 +62,8 @@ Building [**turret-control**](https://github.com/erayfazilordanuc/turret-control
       <p><b><a href="https://github.com/erayfazilordanuc/React-Native--ESP-Communication">React-Native--ESP-Communication</a></b><br>
       Bidirectional BLE link between a React Native app and an ESP32 GATT server: scan, connect, write servo commands, subscribe to notifications.</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/erayfazilordanuc/health-and-exercise-app">
         <img src="assets/health-app.jpg" width="100%" alt="HopeMove health and exercise app"/>
@@ -61,8 +71,6 @@ Building [**turret-control**](https://github.com/erayfazilordanuc/turret-control
       <p><b><a href="https://github.com/erayfazilordanuc/health-and-exercise-app">HopeMove (health-and-exercise-app)</a></b><br>
       Exercise app for adolescents in cancer treatment. React Native client, Spring Boot + PostgreSQL backend. Used in a clinical pilot study; co-author of the <a href="https://doi.org/10.1200/JCO.2026.44.16_suppl.10034">Journal of Clinical Oncology abstract</a> presented at ASCO 2026.</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/erayfazilordanuc/turret-control">
         <img src="assets/turret-control.png" width="100%" alt="turret-control: raw step vs S-curve"/>
@@ -70,25 +78,21 @@ Building [**turret-control**](https://github.com/erayfazilordanuc/turret-control
       <p><b><a href="https://github.com/erayfazilordanuc/turret-control">turret-control</a></b><br>
       Position control for a 2-axis stepper turret. Designed and verified in MATLAB/Simulink; C core, SIL and STM32 HIL in progress.</p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/erayfazilordanuc/dinasour-game-beater">
-        <img src="assets/dino.png" width="100%" alt="Real-time vision agent"/>
-      </a>
-      <p><b><a href="https://github.com/erayfazilordanuc/dinasour-game-beater">dinosaur-game-beater</a></b><br>
-      Bot that plays the Chrome Dino game. A YOLO11n model fine-tuned on game screenshots detects obstacles
-      from live screen capture; distance and spacing rules decide when to jump or duck.</p>
-    </td>
   </tr>
 </table>
+
+<sub>Also: <a href="https://github.com/erayfazilordanuc/dinasour-game-beater">dinosaur-game-beater</a>, a bot that plays the Chrome Dino game with a YOLO11n model fine-tuned on game screenshots.</sub>
 
 <br>
 
 ### Stack
 
 **Embedded & Control**<br>
+![C](https://img.shields.io/badge/C-1F2328?style=flat-square&logo=c&logoColor=A8B9CC)
 ![C++](https://img.shields.io/badge/C++-1F2328?style=flat-square&logo=cplusplus&logoColor=659AD2)
 ![ESP32](https://img.shields.io/badge/ESP32-1F2328?style=flat-square&logo=espressif&logoColor=E7352C)
 ![PlatformIO](https://img.shields.io/badge/PlatformIO-1F2328?style=flat-square&logo=platformio&logoColor=FF7F00)
+![PIC](https://img.shields.io/badge/PIC-1F2328?style=flat-square)
 ![MATLAB](https://img.shields.io/badge/MATLAB-1F2328?style=flat-square)
 ![Simulink](https://img.shields.io/badge/Simulink-1F2328?style=flat-square)
 
@@ -102,6 +106,7 @@ Building [**turret-control**](https://github.com/erayfazilordanuc/turret-control
 **Applications**<br>
 ![TypeScript](https://img.shields.io/badge/TypeScript-1F2328?style=flat-square&logo=typescript&logoColor=4E9BE0)
 ![React Native](https://img.shields.io/badge/React_Native-1F2328?style=flat-square&logo=react&logoColor=61DAFB)
+![Qt / PySide6](https://img.shields.io/badge/Qt_(PySide6)-1F2328?style=flat-square&logo=qt&logoColor=41CD52)
 ![Next.js](https://img.shields.io/badge/Next.js-1F2328?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-1F2328?style=flat-square&logo=springboot&logoColor=6DB33F)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F2328?style=flat-square&logo=postgresql&logoColor=6C8EF5)
